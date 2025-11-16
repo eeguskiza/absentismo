@@ -1,0 +1,1312 @@
+
+Trabajador 04762465Q
+  2025-06-11 -> teoricas=8h, trabajadas=8:40 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:30 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:34 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:34 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:32 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:34 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 08140790D
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  2025-06-23 -> teoricas=8h, trabajadas=4:44 | RECONOCIMIENTO MEDICO
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 11907373C
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 12862030Q
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 14262357B
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=3:30 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  2025-06-13 -> teoricas=8h, trabajadas=3:31 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC AUSENCIAS - BOLSA DE HORAS
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:02 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 14266062J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 14607158L
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:11 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15369857S
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:07 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15372197D
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-12 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-16 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-17 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-18 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-19 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN AUSENCIA PRIVADA
+  2025-06-23 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-25 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-26 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15376636D
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:04 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15377476K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:04 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15378929W
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ACCIDENTE DE TRABAJO
+  2025-06-12 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ACCIDENTE DE TRABAJO
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:02 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15388795R
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-12 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-16 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-17 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-18 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-19 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-23 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-25 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-26 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15389027A
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=4:00 | PERMISO SINDICAL
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | PERMISO SINDICAL
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15390514H
+  2025-06-11 -> teoricas=8h, trabajadas=8:28 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:31 | -
+  2025-06-13 -> teoricas=8h, trabajadas=7:09 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:11 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:31 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:37 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:29 | -
+  2025-06-20 -> teoricas=8h, trabajadas=7:07 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:33 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:35 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:42 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:30 | -
+  2025-06-27 -> teoricas=8h, trabajadas=7:07 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15391673G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=6:45 | VISITA MEDICO ESPECIALISTA S.S
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | INGRESO DE FAMILIARES
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=2:00 | BOLSA DE HORAS
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15392229P
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=6:34 | VISITA MEDICO ESPECIALISTA S.S
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=0:00 | VACACIONES
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | VACACIONES
+  2025-06-25 -> teoricas=8h, trabajadas=0:00 | VACACIONES
+  2025-06-26 -> teoricas=8h, trabajadas=0:00 | VACACIONES
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15393198B
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=0:00 | BOLSA DE HORAS
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | BOLSA DE HORAS
+  2025-06-26 -> teoricas=8h, trabajadas=8:03 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15393660J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15395527V
+  2025-06-11 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-12 -> teoricas=5h, trabajadas=5:01 | -
+  2025-06-13 -> teoricas=5h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-17 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-18 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-19 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-20 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-23 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-24 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-25 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-26 -> teoricas=5h, trabajadas=5:00 | -
+  2025-06-27 -> teoricas=5h, trabajadas=5:00 | -
+  TOTAL TEORICAS: 65.0h
+
+Trabajador 15395940Q
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:02 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=6:49 | ACOMPANAMIENTO FAMILIAR AL MEDICO
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:40 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:45 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=0:00 | PERMISO SINDICAL
+  2025-06-24 -> teoricas=8h, trabajadas=8:46 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=7:47 | PERMISO SINDICAL
+  2025-06-27 -> teoricas=8h, trabajadas=7:48 | PERMISO SINDICAL
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15396460F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=4:00 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC AUSENCIAS - BOLSA DE HORAS
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=5:05 | ACOMPANAMIENTO FAMILIAR AL MEDICO
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15397237W
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:04 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 15400197H
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-17 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | BOLSA DE HORAS
+  2025-06-23 -> teoricas=8h, trabajadas=0:00 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC AUSENCIAS - BOLSA DE HORAS
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 20222731G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=7:35 | ACOMPANAMIENTO FAMILIAR AL MEDICO
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=4:07 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=6:15 | VISITA MEDICO ESPECIALISTA S.S
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 22742941N
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC AUSENCIAS - BOLSA DE HORAS
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 26026521C
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 29033115P
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30603041T
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:09 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | BOLSA DE HORAS
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30618380K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=4:03 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30622831X
+  2025-06-11 -> teoricas=8h, trabajadas=8:51 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:50 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:50 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:43 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:42 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:46 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:48 | -
+  2025-06-24 -> teoricas=8h, trabajadas=6:00 | ACOMPANAMIENTO FAMILIAR AL MEDICO
+  2025-06-25 -> teoricas=8h, trabajadas=8:53 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:48 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:50 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30643572M
+  2025-06-11 -> teoricas=8h, trabajadas=8:41 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:42 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:41 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:42 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:42 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30647310V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30651092G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30653899M
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=7:59 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:04 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30672852Y
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30676252W
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:05 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30688200J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=4:00 | BOLSA DE HORAS AUSENCIAS - PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:03 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 30688493F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=3:04 | PERMISO SINDICAL
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:05 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=3:07 | PERMISO SINDICAL
+  2025-06-25 -> teoricas=8h, trabajadas=4:55 | PERMISO SINDICAL
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=5:01 | PERMISO SINDICAL
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 44172519F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 44174365J
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-12 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-16 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA AUSENCIAS - BAJA MEDICA ENF. COMUN
+  2025-06-17 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-18 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-19 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-23 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-25 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-26 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 44174816G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:04 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=7:10 | BOLSA DE HORAS
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 44340073Y
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=5:03 | BOLSA DE HORAS
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 44341707F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 44346435C
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=4:20 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 44349849F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:08 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 44401665G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=4:24 | ACOMPANAMIENTO FAMILIAR AL MEDICO
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=5:03 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 45668132E
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 45819862K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=4:04 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:02 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 47915750B
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 72577140L
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:55 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:53 | -
+  2025-06-18 -> teoricas=8h, trabajadas=6:07 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 72577457Z
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 72577541Y
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-12 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-16 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-17 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-18 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-19 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-23 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-25 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-26 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 72577828V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:06 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC AUSENCIAS - BOLSA DE HORAS
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 72578077J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=4:00 | BOLSA DE HORAS
+  2025-06-19 -> teoricas=8h, trabajadas=0:00 | BOLSA DE HORAS
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | BOLSA DE HORAS
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | BAJA MEDICA ACCIDENTE DE TRABAJO
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | BAJA MEDICA ACCIDENTE DE TRABAJO
+  2025-06-25 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ACCIDENTE DE TRABAJO
+  2025-06-26 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ACCIDENTE DE TRABAJO
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ACCIDENTE DE TRABAJO
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 72580375B
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:08 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=4:04 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=7:58 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 72583210V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:07 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=6:02 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 72585937F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:06 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | PERMISO SINDICAL
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 76012339F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78865895E
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:07 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=4:00 | BOLSA DE HORAS
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=6:30 | BOLSA DE HORAS
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78866338M
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:08 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=0:00 | INGRESO DE FAMILIARES
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=0:00 | INGRESO DE FAMILIARES
+  2025-06-25 -> teoricas=8h, trabajadas=0:00 | INGRESO DE FAMILIARES
+  2025-06-26 -> teoricas=8h, trabajadas=0:00 | INGRESO DE FAMILIARES
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78870500G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:07 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78872210N
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:08 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78872252P
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78876138F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=4:01 | PERMISO SINDICAL
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=3:08 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | SALIDA A LA MUTUA
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78883431D
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:03 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=6:05 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78894855W
+  2025-06-11 -> teoricas=8h, trabajadas=7:45 | BOLSA DE HORAS
+  2025-06-12 -> teoricas=8h, trabajadas=7:45 | BOLSA DE HORAS
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  2025-06-16 -> teoricas=8h, trabajadas=7:45 | BOLSA DE HORAS
+  2025-06-17 -> teoricas=8h, trabajadas=7:45 | BOLSA DE HORAS
+  2025-06-18 -> teoricas=8h, trabajadas=7:45 | BOLSA DE HORAS
+  2025-06-19 -> teoricas=8h, trabajadas=7:45 | BOLSA DE HORAS
+  2025-06-20 -> teoricas=8h, trabajadas=7:45 | BOLSA DE HORAS
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78896559G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78907688R
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | INGRESO DE FAMILIARES
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 78953616K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:05 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=5:00 | BOLSA DE HORAS
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 79131816V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=5:34 | PERMISO RETRIBUIDO. DNI.VOTACIONES. JUICIOS
+  2025-06-19 -> teoricas=8h, trabajadas=4:09 | PERMISO RETRIBUIDO 6 HORAS ART 36 CC
+  2025-06-20 -> teoricas=8h, trabajadas=4:12 | BOLSA DE HORAS
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 79136681Y
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=3:00 | BOLSA DE HORAS
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 79267279X
+  2025-06-11 -> teoricas=8h, trabajadas=8:06 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:05 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:04 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:03 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:07 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:09 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:07 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:12 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:14 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:14 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:14 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:14 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:16 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 79299271D
+  2025-06-11 -> teoricas=8h, trabajadas=8:27 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:27 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:23 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:28 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:21 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:23 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  TOTAL TEORICAS: 104.0h
+
+Trabajador 79490658J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | PERMISO SINDICAL
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=7:50 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador X4362588V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:01 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador X5107867G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:09 | AUSENCIA PRIVADA
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:43 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  TOTAL TEORICAS: 104.0h
+
+Trabajador X5186803G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | AUSENCIA PRIVADA
+  TOTAL TEORICAS: 104.0h
+
+Trabajador X5561720K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | AUSENCIA PRIVADA
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=6:22 | VISITA MEDICO ESPECIALISTA S.S
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador Y0656383T
+  2025-06-11 -> teoricas=8h, trabajadas=8:05 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:06 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:07 | AUSENCIA PRIVADA
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:16 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:05 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:23 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:24 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:06 | AUSENCIA PRIVADA
+  TOTAL TEORICAS: 104.0h
+
+Trabajador Y2678505P
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | PERMISO RETRIBUIDO. DNI.VOTACIONES. JUICIOS
+  2025-06-12 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=0:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-24 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 104.0h
+
+Trabajador Y2989458R
+  2025-06-11 -> teoricas=8h, trabajadas=8:09 | -
+  2025-06-12 -> teoricas=8h, trabajadas=8:08 | -
+  2025-06-13 -> teoricas=8h, trabajadas=8:22 | AUSENCIA PRIVADA
+  2025-06-16 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-17 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-18 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-19 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-20 -> teoricas=8h, trabajadas=8:00 | -
+  2025-06-23 -> teoricas=8h, trabajadas=8:11 | -
+  2025-06-24 -> teoricas=8h, trabajadas=7:18 | -
+  2025-06-25 -> teoricas=8h, trabajadas=8:17 | -
+  2025-06-26 -> teoricas=8h, trabajadas=8:11 | -
+  2025-06-27 -> teoricas=8h, trabajadas=8:01 | AUSENCIA PRIVADA
+  TOTAL TEORICAS: 104.0h

@@ -1,0 +1,328 @@
+
+Trabajador 04762465Q
+  2025-06-11 -> teoricas=8h, trabajadas=8:40 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 08140790D
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 11907373C
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 12862030Q
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 14262357B
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 14266062J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 14607158L
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15369857S
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15372197D
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15376636D
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15377476K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15378929W
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ACCIDENTE DE TRABAJO
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15388795R
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15389027A
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15390514H
+  2025-06-11 -> teoricas=8h, trabajadas=8:28 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15391673G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15392229P
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15393198B
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15393660J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15395527V
+  2025-06-11 -> teoricas=5h, trabajadas=5:00 | -
+  TOTAL TEORICAS: 5.0h
+
+Trabajador 15395940Q
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15396460F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15397237W
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 15400197H
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 20222731G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 22742941N
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 26026521C
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 29033115P
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30603041T
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30618380K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30622831X
+  2025-06-11 -> teoricas=8h, trabajadas=8:51 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30643572M
+  2025-06-11 -> teoricas=8h, trabajadas=8:41 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30647310V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30651092G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30653899M
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30672852Y
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30676252W
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30688200J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 30688493F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 44172519F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 44174365J
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 44174816G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 44340073Y
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 44341707F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 44346435C
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 44349849F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 44401665G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 45668132E
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 45819862K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 47915750B
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 72577140L
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 72577457Z
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 72577541Y
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | BAJA MEDICA ENF. COMUN
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 72577828V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 72578077J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 72580375B
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 72583210V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 72585937F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 76012339F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78865895E
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78866338M
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78870500G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78872210N
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78872252P
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78876138F
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78883431D
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78894855W
+  2025-06-11 -> teoricas=8h, trabajadas=7:45 | BOLSA DE HORAS
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78896559G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78907688R
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 78953616K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 79131816V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 79136681Y
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 79267279X
+  2025-06-11 -> teoricas=8h, trabajadas=8:06 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 79299271D
+  2025-06-11 -> teoricas=8h, trabajadas=8:27 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador 79490658J
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador X4362588V
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador X5107867G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador X5186803G
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador X5561720K
+  2025-06-11 -> teoricas=8h, trabajadas=8:00 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador Y0656383T
+  2025-06-11 -> teoricas=8h, trabajadas=8:05 | -
+  TOTAL TEORICAS: 8.0h
+
+Trabajador Y2678505P
+  2025-06-11 -> teoricas=8h, trabajadas=0:00 | PERMISO RETRIBUIDO. DNI.VOTACIONES. JUICIOS
+  TOTAL TEORICAS: 8.0h
+
+Trabajador Y2989458R
+  2025-06-11 -> teoricas=8h, trabajadas=8:09 | -
+  TOTAL TEORICAS: 8.0h
